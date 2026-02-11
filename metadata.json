@@ -1,0 +1,5 @@
+{
+  "name": "FattyLiver AI Detector",
+  "description": "An AI-powered diagnostic support tool for automated detection and classification of fatty liver disease from ultrasound images. This mobile-responsive frontend provides signup, login, and a clinical dashboard.",
+  "requestFramePermissions": []
+}
